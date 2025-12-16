@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "3D↔2D Toolkit"
+type: software
+version: 1.0
+authors:
+  - family-names: "Chen"
+    given-names: "Yuyan"
+repository-code: "https://github.com/Yukyin/2d3d_toolkit"
+url: "https://github.com/Yukyin/2d3d_toolkit"
+release-date: "2025-12-16"
+license: "Apache-2.0"
