@@ -188,7 +188,7 @@ Tip: If your browser cannot open `.nii.gz` directly, unzip to `.nii` first and l
 If you use this toolkit in academic work, a simple BibTeX entry you can paste into your paper is:
 
 ```bibtex
-@software{2d3d_toolkit,
+@misc{2d3d_toolkit,
   title   = {Generic 3D↔2D slicing and multiview fusion toolkit},
   author  = {Yuyan Chen},
   year    = {2025},
@@ -204,3 +204,15 @@ Then cite it in LaTeX as:
 ```
 
 If you use any third-party template volume or dataset with this pipeline, please cite the original source accordingly.
+
+---
+
+## 8. License
+
+This project is licensed under the PolyForm Noncommercial License 1.0.0.
+
+- Noncommercial use, including academic and research use, is permitted under the license.
+- Commercial use is not permitted under this license and requires a separate commercial agreement.
+
+See `LICENSE` and `NOTICE` for details. If you need commercial licensing, contact the maintainer at <yolandachen0313@gmail.com>.
+
